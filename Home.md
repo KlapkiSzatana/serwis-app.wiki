@@ -13,9 +13,9 @@ To wiki opisuje zasadę działania aplikacji, jej pliki, bazę danych i najważn
 - [Komunikacja: e-mail i SMS](07-komunikacja)
 - [Wydruki i raporty](08-wydruki-raporty)
 - [Backup i przywracanie](09-backup-i-przywracanie)
-- [Konta i bezpieczeństwo](10-konta-i-bezpieczenstwo)
-- [Tłumaczenia](11-tlumaczenia)
-- [Utrzymanie i rozwój](12-utrzymanie-i-rozwoj)
+- [Konta i bezpieczeństwo](10-konta-i-bezpieczeństwo)
+- [Tłumaczenia](11-tłumaczenia)
+- [Utrzymanie i rozwój](12-utrzymanie-i-rozwój)
 
 ## Najkrótszy opis
 
