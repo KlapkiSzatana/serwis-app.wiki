@@ -6,7 +6,7 @@ To wiki opisuje zasadę działania aplikacji, jej pliki, bazę danych i najważn
 
 - [Uruchomienie i wymagania](01-uruchomienie)
 - [Architektura aplikacji](02-architektura)
-- [Pliki i scieżki](03-pliki-i-sciezki)
+- [Pliki i ścieżki](03-pliki-i-ścieżki)
 - [Baza danych](04-baza-danych)
 - [Ustawienia](05-ustawienia)
 - [Zlecenia i klienci](06-zlecenia-i-klienci)
